@@ -45,7 +45,7 @@ pip install pytmd
 Tides from FES2014 can now be modelled using the `model_tides` function in this repository:
 ```
 import pandas as pd
-from deafrica_coastlines.raster import model_tides
+from coastlines.raster import model_tides
 
 lons=[155, 160] 
 lats=[-35, -36] 
