@@ -42,7 +42,7 @@ If the `pyTMD` Python package is not installed on your system, this can be insta
 ```
 pip install pytmd
 ```
-Tides from FES2014 can now be modelled using the `model_tides` function on the DEAfrica Coastlines branch of this repository. 
+Tides from FES2014 can now be modelled using the `model_tides` function in this repository:
 ```
 import pandas as pd
 from deafrica_coastlines.raster import model_tides
